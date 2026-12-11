@@ -504,7 +504,7 @@ var JSON_Questionario = "./simulador/espectrofotometria.dat";
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Parte 5 - Complemento</span></a>
+ <span class="menu-text">Parte 5 — Complemento</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Alternar seção">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -1111,6 +1111,31 @@ var JSON_Questionario = "./simulador/espectrofotometria.dat";
 <li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> = comprimento de onda, em nanômetros (nm).</li>
 </ul>
 <p><strong>Note</strong> que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> — e, portanto, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> — depende de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>. Essa dependência é o que dá origem ao <strong>espectro de absorção</strong>: medindo <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> em função de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>, com <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℓ</mi><annotation encoding="application/x-tex">\ell</annotation></semantics></math> e <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> fixos, traça-se a curva que caracteriza a espécie. É desse espectro que se extrai a informação prática da análise: a escolha do comprimento de onda em que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> é máximo (ou suficientemente alto), onde a medida é mais sensível e a Lei de Beer se aplica com maior fidelidade. Uma vez escolhido esse <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>, ele é fixado durante toda a calibração — e o que resta da Lei de Beer é o modelo <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>i</mi></msub><mo>=</mo><mi>ε</mi><mo>⋅</mo><mi>ℓ</mi><mo>⋅</mo><msub><mi>c</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">A_i  = \varepsilon \cdot \ell \cdot c_i</annotation></semantics></math> nas seções seguintes.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Exemplo de Espectro de Absorção
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="resources/espectro_Acido_VanadoMolidatoFosforico.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Espectro de Absorção do Ácido Vanadomolibdatofosfórico"><img src="resources/espectro_Acido_VanadoMolidatoFosforico.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%" alt="Espectro de Absorção do Ácido Vanadomolibdatofosfórico."></a></p>
+</figure>
+</div>
+<figcaption>Espectro de Absorção do Ácido Vanadomolibdatofosfórico</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
 <blockquote class="blockquote">
 <p><strong>Obs.:</strong> a absorbância <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> é <strong>sempre adimensional</strong>, qualquer que seja a unidade de concentração, pois é o logaritmo de uma razão entre intensidades (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mn>0</mn></msub><mi>/</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">I_0/I</annotation></semantics></math>), que é um número puro. O que varia com a unidade de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> é a absortividade <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>: quando a concentração é expressa em <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mtext mathvariant="normal">mol·L</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">\text{mol·L}^{-1}</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> recebe o nome de <strong>coeficiente de absortividade molar</strong>, com unidade <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mtext mathvariant="normal">L·mol</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>⋅</mo><msup><mtext mathvariant="normal">cm</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\text{L·mol}^{-1}\cdot\text{cm}^{-1}</annotation></semantics></math>; quando <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> é expressa em <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mtext mathvariant="normal">g·L</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">\text{g·L}^{-1}</annotation></semantics></math>, fala-se simplesmente em <strong>absortividade (específica)</strong>, com unidade <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mtext mathvariant="normal">L·g</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>⋅</mo><msup><mtext mathvariant="normal">cm</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\text{L·g}^{-1}\cdot\text{cm}^{-1}</annotation></semantics></math>. Essa distinção é uma convenção de <strong>nomenclatura</strong> (IUPAC), e as unidades explícitas de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> são o que garante, por análise dimensional, que o produto <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>ε</mi><mo>⋅</mo><mi>ℓ</mi><mo>⋅</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">A = \varepsilon \cdot \ell \cdot c</annotation></semantics></math> resulte em uma grandeza adimensional.</p>
 </blockquote>
@@ -1125,7 +1150,7 @@ var JSON_Questionario = "./simulador/espectrofotometria.dat";
 <figure class="figure">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="resources/Diagrama_Equacao_Linear_PB.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Representação gráfica da relação linear: A_i=m\cdot c_i+n, com destaque para o coeficiente angular: m=\mathrm{tg}(\alpha); e o intercepto: n."><img src="resources/Diagrama_Equacao_Linear_PB.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%" alt="Representação gráfica da relação linear."></a></p>
+<p><a href="resources/Diagrama_Equacao_Linear_PB.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Representação gráfica da relação linear: A_i=m\cdot c_i+n, com destaque para o coeficiente angular: m=\mathrm{tg}(\alpha); e o intercepto: n."><img src="resources/Diagrama_Equacao_Linear_PB.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%" alt="Representação gráfica da relação linear."></a></p>
 </figure>
 </div>
 <figcaption>Representação gráfica da relação linear: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>i</mi></msub><mo>=</mo><mi>m</mi><mo>⋅</mo><msub><mi>c</mi><mi>i</mi></msub><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">A_i=m\cdot c_i+n</annotation></semantics></math>, com destaque para o coeficiente angular: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">g</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">m=\mathrm{tg}(\alpha)</annotation></semantics></math>; e o intercepto: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</figcaption>
@@ -1899,7 +1924,7 @@ var JSON_Questionario = "./simulador/espectrofotometria.dat";
 <section id="simulação" class="level3">
 <h3 class="anchored" data-anchor-id="simulação">Simulação</h3>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1908,7 +1933,7 @@ var JSON_Questionario = "./simulador/espectrofotometria.dat";
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse show">
+<div id="callout-2" class="callout-2-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
 <p>Visualize a simulação do processo de calibração (<a href="./resources/Sim_Espectrofotometro_curve.html" target="_blank" rel="noopener noreferrer">abrir em nova aba</a>):</p>
 </div>
@@ -2412,7 +2437,7 @@ Fluxograma&nbsp;16.1: Sequência de cálculo e etapas para a determinação de f
 <section id="resumo-visual" class="level2">
 <h2 class="anchored" data-anchor-id="resumo-visual">Resumo Visual</h2>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2421,13 +2446,13 @@ Fluxograma&nbsp;16.1: Sequência de cálculo e etapas para a determinação de f
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="./resources/Prancha Colorida/Espectro_P_Tecido_Foliar.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Espectrofotometria — Determinação de Fósforo por Espectrofotometria"><img src="./resources/Prancha Colorida/Espectro_P_Tecido_Foliar.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Espectrofotometria — Determinação de Fósforo por Espectrofotometria"></a></p>
+<p><a href="./resources/Prancha Colorida/Espectro_P_Tecido_Foliar.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Espectrofotometria — Determinação de Fósforo por Espectrofotometria"><img src="./resources/Prancha Colorida/Espectro_P_Tecido_Foliar.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Espectrofotometria — Determinação de Fósforo por Espectrofotometria"></a></p>
 </figure>
 </div>
 <figcaption>Espectrofotometria — Determinação de Fósforo por Espectrofotometria</figcaption>
